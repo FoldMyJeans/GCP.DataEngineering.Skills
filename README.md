@@ -1,22 +1,12 @@
 # GCP.DataEngineering.Skills
 
-Data engineering on Google Cloud, in one place. Free study material for the data certifications, and agent skills for building real projects with what those certifications teach.
+Agent skills for data engineering on Google Cloud: how to build real projects, and where they go wrong.
 
 Unofficial. Not affiliated with or endorsed by Google.
 
-## What are you here for?
-
-| You want to | Go to |
-|---|---|
-| Pass the Associate Data Practitioner exam | [certifications/associate-data-practitioner](certifications/associate-data-practitioner/README.md): the handbook, practice sets, hands-on notes and a two week plan |
-| Pass the Professional Data Engineer exam | [certifications/professional-data-engineer](certifications/professional-data-engineer/README.md): not written yet |
-| Build something on Google Cloud with an AI agent | [The skills](#the-skills) below |
-
-You only need the part you came for. Nothing in one depends on the other.
-
 ## The skills
 
-Exam notes teach you to pick the right answer. A skill tells an agent how to build the thing, and where it goes wrong. These come from working through Google Cloud hands-on, so they carry the exact errors and traps I hit. Where a skill goes beyond what I ran myself, it says so.
+A skill tells an agent how to build the thing, and where it goes wrong. These come from working through Google Cloud hands-on, so they carry the exact errors and traps I hit. Where a skill goes beyond what I ran myself, it says so.
 
 | Skill | What it does | Example trigger |
 | --- | --- | --- |
