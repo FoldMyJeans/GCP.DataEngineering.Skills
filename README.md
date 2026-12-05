@@ -1,6 +1,6 @@
 # GCP.DataEngineering.Skills
 
-Agent skills for data engineering on Google Cloud: how to build real projects, and where they go wrong.
+Agent skills for building data engineering projects on Google Cloud.
 
 Unofficial. Not affiliated with or endorsed by Google.
 
