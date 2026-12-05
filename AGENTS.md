@@ -4,10 +4,7 @@ Operating rules for this repo, for any coding agent and any human editing it.
 
 ## What this repo is
 
-Two things that share a subject:
-
-- `skills/` holds agent skills for building on Google Cloud. To use one for a task, read its `SKILL.md`, then the reference it points to.
-- `certifications/` holds study material, one folder per exam. It is written for people, and the skills do not depend on it.
+`skills/` holds agent skills for building on Google Cloud. To use one for a task, read its `SKILL.md`, then the reference it points to.
 
 ## Content rules for the whole repo
 
@@ -27,7 +24,6 @@ The repo is public, so these apply to every file.
 - Never state a count of things this repo contains. The number goes stale.
 - Use a product's current name, with the old one in brackets the first time a file uses it: Knowledge Catalog (used to be Dataplex). Agents and older docs often know only the old name.
 
-The working notes in `certifications/*/learning-notes` are deliberately long and unpolished. Keep their voice when adding to them.
 
 ## How the skills are structured
 
